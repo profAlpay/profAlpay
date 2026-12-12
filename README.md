@@ -1,21 +1,25 @@
 <h1 align="center">Hi 👋, I'm Alpay</h1>
 <h3 align="center">Co Founder by Aluma</h3>
 
-- 🔭 I'm currently working on **  heats.social , Heats app , tırsepeti.com , tırsepeti app **
+- 🔭 I'm currently working on **  heats.social , tırsepeti.com , goos.org.tr , e-hoos.com , qrkapi.com , bayicar.com **
 
 - Tırsepeti : https://xn--trsepeti-tkb.com/ , https://play.google.com/store/apps/details?id=com.tirsepeti.tirmobil , https://apps.apple.com/tr/app/t%C4%B1rsepeti/id6754330505 
 
-- Heats : https://www.heats.social/
+- Heats : https://www.heats.social/ ,https://apps.apple.com/in/app/heats-social/id6759448448 ,https://play.google.com/store/apps/details?id=com.heats.social
 
-- Goos : https://goos.org.tr/  ,https://play.google.com/store/apps/details?id=com.companyname.goosmobil&utm_source=emea_Med
+- Goos : https://goos.org.tr/  ,https://apps.apple.com/us/app/goos-okul-otomasyonu/id6829715301 , https://play.google.com/store/apps/details?id=com.goos.mobile
+  
+- E-Hoos : https://e-hoos.com/
 
-- E-Hoos : coming soon 
+- QRkapi : https://qrkapi.com/ ,https://apps.apple.com/tr/app/qr-kap%C4%B1/id6761417947?l=tr ,https://play.google.com/store/apps/details?id=com.ilkyatirimgrup.qrkapi&hl=tr
+
+- Bayicar : https://www.bayicar.com/
 
 - 🌱 I'm currently learning **everything for work**
 
 - 💬 Ask me about **You can ask whatever you want**
 
-- 📫 How to reach me **alpayalbayrak59@gmail.com and alpay@alumatechnology.com**
+- 📫 How to reach me **alpayalbayrak59@gmail.com , alpay@alumatechnology.com and aalbayrak@ilkyatirimgrup.com.tr**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
